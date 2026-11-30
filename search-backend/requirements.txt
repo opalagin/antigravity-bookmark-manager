@@ -3,10 +3,10 @@ uvicorn==0.54.0
 sqlmodel==0.0.50
 asyncpg==0.32.0
 pgvector==0.5.1
-openai==3.55.1
-httpx==0.28.1
+openai==3.60.0
+httpx==0.29.0
 slowapi==0.1.10
 fastembed==0.9.1
 pyjwt==2.15.1
-regex>=2026.11.19
+regex>=2026.11.25
 greenlet>=3.5.6
